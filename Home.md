@@ -24,5 +24,15 @@ This project introduces a robot car that connects to a web interface for the pur
 4. Security implementation to make sure product is secure and isn’t affected by interference from other cars.
 5. A user-friendly and accessible website.
 
+#### Possible Drag-and-Drop Functions
+1. Move Forward
+2. Move Backwards
+3. Turn Right/Left (Need some implementation ideas)
+4. Loops (for/while loops)
+5. If/else conditions
+6. Horn (Audio cue to interact with the users)
+7. Dance (Probably a predefined set of movements)
+
+
 ### Potential Features
 
