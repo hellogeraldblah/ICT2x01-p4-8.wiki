@@ -1,4 +1,4 @@
-# Welcome to the ICT2X01-team04-8 wiki!
+# Welcome to the ICT2x01-p4-8 wiki!
 
 ## Team Members
 * GERALD PEH
