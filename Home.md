@@ -13,12 +13,12 @@ This project introduces a robot car that connects to a web interface for the pur
 The web interface will consist of a dashboard showing status information on the car.
 
 ### Essential Features
-1. Dashboard - displays all the status information like a real car. Could have all the components on the car reflected and an indication that they are all connected and working. Could indicate the speed and direction of the car also.
-2. A map to reflect how the car has moved.
-3. Drag-and-drop blocks to aid players with learning logical thinking.
-4. Security implementation to make sure product is secure and isn’t affected by interference from other cars.
-5. A user-friendly and accessible website.
-6. Maze.
+1. Dashboard - displays all the status information like a real car. Could have all the components on the car reflected and an indication that they are all connected and working
+2. A map to reflect how the car has moved
+3. Drag-and-drop blocks to aid players with learning logical thinking
+4. Security implementation to make sure product is secure and isn’t affected by interference from other cars
+5. A user-friendly and accessible website
+6. Maze
 
 #### Possible Drag-and-Drop Functions
 1. Move Forward
@@ -28,6 +28,9 @@ The web interface will consist of a dashboard showing status information on the 
 5. If/else conditions
 6. Horn (Audio cue to interact with the players)
 7. Dance (Probably a predefined set of movements)
+
+### Potential Features
+1. Hints for players 
 
 ### Initial Requirements of Client
 1. Guide user (kids) to design and build their own challenges while teaching critical problem-solving and computational thinking skills.
