@@ -8,7 +8,7 @@
 * QUEK CHECK WEE
 
 ## Project Introduction
-This project introduces a robot car that connects to a web interface for the purposes of educating children on programming logic through the usage of gamification. The current project implementation is to allow the users to use the Drag-and-Drop blocks functionality to control the robot car. The robot car will then be placed within a maze filled with detachable blocks that acts as walls. Using this physical maze, users will be able to create and design their own challenges while having the enjoyment of seeing the car's movement interact with the maze.
+This project introduces a robot car that connects to a web interface for the purposes of educating children on programming logic through the usage of gamification. The current project implementation is to allow the users to use the Drag-and-Drop blocks functionality to control the robot car. The challenge will be for the users to get through a maze that the robot car will be in. 
 
 The web interface will consist of a dashboard showing status information on the car. 
 
