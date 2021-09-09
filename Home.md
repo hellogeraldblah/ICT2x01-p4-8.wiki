@@ -25,7 +25,7 @@ The web interface will consist of a dashboard showing status information on the 
 3. Drag-and-drop blocks to aid users with learning logical thinking.
 4. Security implementation to make sure product is secure and isn’t affected by interference from other cars.
 5. A user-friendly and accessible website.
-6. Physical maze with detachable blocks.
+6. Maze.
 
 #### Possible Drag-and-Drop Functions
 1. Move Forward
