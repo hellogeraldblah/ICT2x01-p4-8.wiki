@@ -1,8 +1,8 @@
 # Welcome to the ICT2x01-p4-8 wiki!
 
 ## Team Members
+* KAREEM MOHAMED ASHIQ (Leader)
 * GERALD PEH
-* KAREEM MOHAMED ASHIQ
 * POEY JIN RONG, JEROME
 * LEE HUI SHAN
 * QUEK CHECK WEE
